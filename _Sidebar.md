@@ -4,3 +4,8 @@
 - [Create a PR]()
 - [Review a PR]()
 - [Raise an Issue]()
+
+## Health files
+
+- [CONTRIBUTING]()
+- [CODE OF CONDUCT]()
