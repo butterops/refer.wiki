@@ -12,14 +12,14 @@ We are developing this web-clipper to support following
 - Clip basic and rich contents from internet
 - Quick-clips from most browsed, content heavy websites
 
-## Resources
-- [Project Features]()
-- [Project Status]()
-- [Project Contribution Guide]()
-
-## What makes Refer different?
+## What makes **Refer - Web Clipper** different?
 - Best web-clipper to support note taking while learning from youtube, lynda 
 - Can recognize the web contents as they are like text, images, tables, lists
 - Recognizes and ships clip source, for better organization
 - One should be able to store clipped references to a backend of his preference
 - Personalized understanding for few of the most browsed and content heavy websites e.g. medium.com
+
+## Resources
+- [Project Features]()
+- [Project Status]()
+- [Project Contribution Guide]()
