@@ -8,4 +8,4 @@ Our attempt with this web-clipper is to be able to support following
 
 - Storing clips into multiple backends
 - Clipping basic and rich contents from internet
-- Better collection from specific websites
+- Better collection from most browsed content heavy websites
