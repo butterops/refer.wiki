@@ -1,1 +1,1 @@
-A ButterOps product
+Refer - Web Clipper is an open source browser extension developed and maintained by ButterOps Dev Community members.
