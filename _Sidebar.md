@@ -1,4 +1,4 @@
-## Dev Checklists
+## Checklists
 
 - [Release to chrome web store]()
 - [Create a PR]()
