@@ -1,10 +1,10 @@
 ## Navigation
 
 About project
-- [Home]
-- [Features]
-- [Planning]
-- [Contact/Support]
+- [Home]()
+- [Features]()
+- [Planning]()
+- [Contact/Support]()
 
 Checklists
 
