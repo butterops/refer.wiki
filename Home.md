@@ -12,7 +12,7 @@ We are developing this web-clipper to support following
 - Clip basic and rich contents from internet
 - Quick-clips from most browsed, content heavy websites
 
-## What makes **Refer - Web Clipper** different?
+## What makes Refer - Web Clipper different?
 - Best web-clipper to support note taking while learning from youtube, lynda 
 - Can recognize the web contents as they are like text, images, tables, lists
 - Recognizes and ships clip source, for better organization
