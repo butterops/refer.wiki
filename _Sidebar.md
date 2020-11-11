@@ -1,17 +1,17 @@
 ## Navigation
 
-### Tracking Project Status
-- [Next Milestone](https://github.com/butterops/refer/milestone/1)
-- [All Issues](https://github.com/butterops/refer/issues)
-- [Project Management Board](https://github.com/orgs/butterops/projects/1)
+### Project Management
+- [Project Management Board](https://github.com/butterops/refer/projects/1)
+- [Tasks in progress](https://github.com/butterops/refer/projects/1#column-11641683)
+
+### Version & Releases
 - [Planned Milestones](https://github.com/butterops/refer/milestone/)
 - [Releases](https://github.com/butterops/refer/releases)
 
-### Exploring Project Features
-- [All features]()
-- [Features in progress]()
-- [Released features]()
+### Project Features
+- [All features](https://github.com/butterops/refer/issues?q=label%3A%22new+feature%22+)
+- [Released features](https://github.com/butterops/refer/issues?q=label%3A%22new+feature%22+is%3Aclosed)
 
 ### Contribution Guides
-- [How to contribute?]()
-- [Code of conduct]()
+- [How to contribute?](https://github.com/butterops/refer/blob/master/CONTRIBUTING.md)
+- [Code of conduct](https://github.com/butterops/refer/blob/master/CODE_OF_CONDUCT.md)
