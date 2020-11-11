@@ -1,7 +1,7 @@
 ## Navigation
 
 #### Squad
-  - [Dev team](https://github.com/orgs/butterops/teams/team-reference)
+  - [Dev team](https://github.com/orgs/butterops/teams/team-reference/members)
   - [Contributors](https://github.com/butterops/refer/graphs/contributors)
   - [Join our slack](https://butterops.slack.com)
 
