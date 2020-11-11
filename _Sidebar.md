@@ -12,6 +12,6 @@
 - [Features in progress]()
 - [Released features]()
 
-#### Health files
-- [CONTRIBUTING]()
-- [CODE OF CONDUCT]()
+#### Contribution Guides
+- [How can I contribute to the Project?]()
+- [Expectations for behavior/code of conduct]()
