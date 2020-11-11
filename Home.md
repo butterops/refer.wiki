@@ -19,7 +19,5 @@ We are developing this web-clipper to support following
 - One should be able to store clipped references to a backend of his preference
 - Personalized understanding for few of the most browsed and content heavy websites e.g. medium.com
 
-## Resources
-- [Project Features]()
-- [Project Status]()
-- [Project Contribution Guide]()
+## Contact/Support
+Mail our team at team@butterops.dev, or join our [#slack](https://butterops.slack.com) to have a chat with us.
