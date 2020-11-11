@@ -12,6 +12,6 @@
 - [Features in progress]()
 - [Released features]()
 
-#### Contribution Guides
-- [How can I contribute?]()
+### Contribution Guides
+- [How to contribute?]()
 - [Code of conduct]()
