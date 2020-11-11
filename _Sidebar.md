@@ -14,7 +14,7 @@
   - [Releases](https://github.com/butterops/refer/releases)
 
 
-#### Project Features
+#### Web Clipper Features
   - [All features](https://github.com/butterops/refer/issues?q=label%3A%22new+feature%22+)
   - [Released features](https://github.com/butterops/refer/issues?q=label%3A%22new+feature%22+is%3Aclosed)
 
