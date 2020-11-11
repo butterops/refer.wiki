@@ -1,7 +1,7 @@
 ## Navigation
 
 ### Project Management
-- [Project Management Board](https://github.com/butterops/refer/projects/1)
+- [Kanban Board](https://github.com/butterops/refer/projects/1)
 - [Tasks in progress](https://github.com/butterops/refer/projects/1#column-11641683)
 
 ### Version & Releases
