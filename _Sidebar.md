@@ -13,5 +13,5 @@
 - [Released features]()
 
 #### Contribution Guides
-- [How can I contribute to the Project?]()
-- [Expectations for behavior/code of conduct]()
+- [How can I contribute?]()
+- [Code of conduct]()
