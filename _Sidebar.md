@@ -7,6 +7,11 @@
 - [Planned Milestones](https://github.com/butterops/refer/milestone/)
 - [Releases](https://github.com/butterops/refer/releases)
 
+### Exploring Project Features
+- [All features]()
+- [Features in progress]()
+- [Released features]()
+
 #### Health files
 - [CONTRIBUTING]()
 - [CODE OF CONDUCT]()
