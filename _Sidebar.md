@@ -10,7 +10,7 @@
   - [Tasks in progress](https://github.com/butterops/refer/projects/1#column-11641683)
 
 #### Versions & Releases
-  - [Planned Milestones](https://github.com/butterops/refer/milestone/)
+  - [Planned Milestones](https://github.com/butterops/refer/milestones/)
   - [Releases](https://github.com/butterops/refer/releases)
 
 
