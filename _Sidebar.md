@@ -1,13 +1,16 @@
 ## Navigation
 
-#### Squad
-  - [Dev team](https://github.com/orgs/butterops/teams/team-reference/members)
-  - [Contributors](https://github.com/butterops/refer/graphs/contributors)
-  - [Join our slack](https://butterops.slack.com)
 
-#### Project Management
-  - [Kanban Board](https://github.com/butterops/refer/projects/1)
-  - [Tasks in progress](https://github.com/butterops/refer/projects/1#column-11641683)
+| Squad |
+|-------|
+| 📝 [Dev team](https://github.com/orgs/butterops/teams/team-reference/members)|
+| 🥞 [Contributors](https://github.com/butterops/refer/graphs/contributors)|
+| 🌁 [Join our slack](https://butterops.slack.com)|
+
+| Project Management|
+|-------|
+| [Kanban Board](https://github.com/butterops/refer/projects/1)|
+| [Tasks in progress](https://github.com/butterops/refer/projects/1#column-11641683)|
 
 #### Versions & Releases
   - [Planned Milestones](https://github.com/butterops/refer/milestones/)
