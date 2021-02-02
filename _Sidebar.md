@@ -1,4 +1,4 @@
-| Navigation|
+| Navigation <img width=200/>|
 |-------|
 | _Squad_ |
 | [Dev team](https://github.com/orgs/butterops/teams/team-reference/members)|
